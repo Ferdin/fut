@@ -1,0 +1,34 @@
+.bubble {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #6f00ff; /* black moon */
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  position: absolute;
+}
+
+/* white circle that becomes the visible crescent */
+.bubble::before {
+  content: "";
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff; /* white inner circle */
+  top: 7px; /* vertical centering */
+  left: 6px; /* push toward left edge so some white peeks out */
+}
+
+/* small black circle that overlaps the white to carve the crescent */
+.bubble::after {
+  content: "";
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #6f00ff; /* black cutter */
+  top: 8px;
+  left: 14px; /* move slightly right to hide most of the white */
+}
