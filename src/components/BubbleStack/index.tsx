@@ -20,7 +20,6 @@ export default function BubbleStack() {
       //   ]);
       const proxy = { x: 0 };
       const angle = -random;
-      console.log(`Random - ${random}, Scale Random - ${random_size}`);
       const amplitude = 20;
       const frequency = 0.05;
 
